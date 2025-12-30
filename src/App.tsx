@@ -1,24 +1,21 @@
 import './App.css';
-import Input from './components/Input';
-import Login from './components/Login.tsx';
-import LoginPage from './components/LoginPage';
-import { Table } from './components/tables/Table';
-import TableProducts from './components/tables/TableProducts';
-import TableUser from './components/tables/TableUser';
-
-
-
+import Grid from './Others/components/grid';
+import Sidebar from './Others/components/Sidebar';
+import Lots from './Lots';
+import LogLayout from './components/LogLayout';
+import Logs from './Mio/Logs';
 
 
 
 
 const App = () => {
-  return(
-    
-    //<TableUser/>
-    
-    <Login/>
+  return (
+    <div>
+<Logs/>
+
+    </div>
   )
+
 
 };
 
